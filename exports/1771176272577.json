@@ -1,0 +1,15 @@
+{
+  "timestamp": 1771176272577,
+  "operation": {
+    "id": "settings:config:package"
+  },
+  "projectId": "build-a-mobile-first-booking-web",
+  "files": [
+    {
+      "path": "/mnt/data/build-a-mobile-first-booking-web/backend/.env",
+      "type": "text",
+      "size": 345,
+      "dependencies": false
+    }
+  ]
+}
